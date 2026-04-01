@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Store</title>
+<style>
+body {font-family: Arial; margin:0; background:#f8f8f8;}
+header {background: linear-gradient(45deg,#ff6a00,#ffb347); padding:15px; color:white; text-align:center;}
+nav {display:flex; justify-content:center; gap:20px; background:#333; padding:10px;}
+nav a {color:white; text-decoration:none;}
+.container {padding:20px;}
+.products {display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px;}
+.card {background:white; padding:10px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.2); text-align:center;}
+.card img {width:100%; border-radius:10px;}
+button {background:#ff6a00; color:white; border:none; padding:10px; cursor:pointer; border-radius:5px;}
+.cart {position:fixed; right:10px; top:10px; background:white; padding:10px; border-radius:10px; box-shadow:0 0 5px rgba(0,0,0,0.3);}
+footer {background:#333; color:white; text-align:center; padding:10px; margin-top:20px;}
+</style>
+</head>
+<body><header>
+<h1>Fashion Hub</h1>
+<p>Beautiful Styles for You</p>
+</header><nav>
+<a href="#home">Home</a>
+<a href="#wedding">Wedding Wear</a>
+<a href="#shorts">Shorts Wear</a>
+<a href="#shirts">Shirts & Trousers</a>
+<a href="#account">Account</a>
+</nav><div class="cart">
+<h3>Cart: <span id="count">0</span></h3>
+</div><div class="container" id="home">
+<h2>Home</h2>
+<div class="products">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521334884684-d80222895322">
+<h3>Casual Shirt</h3>
+<p>₹799</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1593032465171-8b1c9bfcfd9b">
+<h3>Wedding Dress</h3>
+<p>₹4999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+</div>
+</div><div class="container" id="wedding">
+<h2>Wedding Wear</h2>
+<div class="products">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6">
+<h3>Bridal Dress</h3>
+<p>₹8999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+</div>
+</div><div class="container" id="shorts">
+<h2>Shorts Wear</h2>
+<div class="products">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1592878849122-5f7c9c1cbe0b">
+<h3>Cool Shorts</h3>
+<p>₹599</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+</div>
+</div><div class="container" id="shirts">
+<h2>Shirts & Trousers</h2>
+<div class="products">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520975928311-9b55a3e5f8d4">
+<h3>Formal Shirt</h3>
+<p>₹999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+<h3>Trousers</h3>
+<p>₹1299</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+</div>
+</div><div class="container" id="account">
+<h2>Account</h2>
+<p>Login / Signup coming soon...</p>
+</div><footer>
+<p>© 2026 Fashion Hub</p>
+</footer><script>
+let count = 0;
+function addToCart(){
+count++;
+document.getElementById('count').innerText = count;
+}
+</script></body>
+</html>
